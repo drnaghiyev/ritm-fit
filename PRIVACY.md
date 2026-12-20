@@ -1,21 +1,33 @@
-# Ritm Fit və məxfilik
+# Ritm Fit · Məxfilik
 
-## Cihazda saxlanan məlumatlar
+3.1.0 buraxılışı · 20 dekabr 2026
 
-Ritm Fit profil adını, cinsi, yaşı, çəkini, boyu, məşq seçimlərini, çəki tarixçəsini, setləri, sevimliləri və məşq irəliləyişini cihazdakı yerli yaddaşda saxlayır. Hər profil ayrıca şifrələnir. Profilə daxil olmaq üçün ad və şifrə lazımdır.
+## Onlayn hesab
 
-Şifrəni və profili saxlamaq üçün uzaq hesab xidməti yoxdur. Şifrəni unutsan, profilin və ehtiyat faylının məzmununu bərpa etmək mümkün olmayacaq. Ortaq cihazda məşqdən sonra **Profil → Çıxış et** düyməsinə toxun.
+**Qeydiyyatdan keç → Onlayn** seçdikdə e-poçt ünvanını və şifrəni Google-un Firebase Authentication xidməti emal edir. Şifrə məşq qeydlərinə, GitHub-a və ya ehtiyat faylına yazılmır. Təsdiq və şifrə yeniləmə məktubları Firebase vasitəsilə göndərilir. İstifadəçilər üçün ödəniş və abunə yoxdur.
 
-## İnternet sorğuları
+Ünvanını təsdiqləyəndən sonra profil adı, cins, yaş, boy, çəki, plan və menyu seçimləri, çəkilərin tarixçəsi, sevimli hərəkətlər, istifadə etdiyin çəkilər, tamamlanmış və yarımçıq məşqlər hesabına bağlı saxlanır. Məşq bazası Google Cloud Firestore-un Avropa regionundadır. Firebase Authentication ayrıca xidmətdir. [Firebase-in məlumat emalı və məxfilik məlumatları](https://firebase.google.com/support/privacy)
 
-Android tətbiqi yenilənmələri yoxlamaq üçün GitHub-a sorğu göndərir. GitHub internet ünvanını və sorğuda göstərilən tətbiq versiyasını görə bilər. Sorğuya ad, şifrə, bədən ölçüləri və məşq qeydləri əlavə edilmir. APK yalnız yükləmə düyməsi seçildikdən sonra endirilir. Mənbə linkləri xarici brauzerdə açılır. [GitHub məxfilik qaydaları](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+Tətbiq məlumatları HTTPS ilə ötürür. Bazanın giriş qaydaları təsdiqlənmiş istifadəçi hesabına yalnız öz profilini oxumağa və dəyişməyə icazə verir. Server tərəfində layihənin səlahiyyətli inzibatçılarının texniki çıxışı ola bilər. Profil məlumatları GitHub-da dərc edilmir.
 
-Tətbiq reklam, izləmə və analitika xidməti işlətmir. Kameraya, mikrofona, kontaktlara və məkana giriş istəmir.
+Yeni cihazdan giriş və buludda saxlama internet tələb edir. Bağlantı kəsilərsə, açıq hesabdakı göndərilməmiş dəyişikliklər telefonda şifrəli saxlanır. Bu nüsxə yalnız həmin hesaba yenidən daxil olduqda açılır. Telefon itərsə, tətbiq silinərsə və ya məlumatları təmizlənərsə, **hələ göndərilməmiş** dəyişikliklər itə bilər. **Profil → İndi sinxronlaşdır** seç və **Buludda saxlanılıb** yazısını yoxla. Xidmətin pulsuz limitlərinə çatdıqda sinxronizasiya müvəqqəti dayana bilər.
+
+## Bu cihazda
+
+**Bu cihazda** seçdikdə ad və şifrə ilə yerli, şifrəli profil yaradılır. Yerli profillər avtomatik buluda göndərilmir. Bu profilə e-poçtla şifrə bərpası tətbiq edilmir. **Profil → Onlayn hesaba keç** seçdikdə məlumatların təsdiqlədiyin ünvandakı boş hesaba köçürülür. Əvvəlki yerli profil telefonda ayrıca qalır. Sonrakı məşqlər üçün **Onlayn** seçimi ilə daxil ol.
 
 ## İxrac və silinmə
 
-**Ehtiyat nüsxəni saxla** düyməsi seçdiyin qovluğa şifrəli `.ritm` faylı yazır. **Fərdi PDF** açıq sənəd yaradır. Paylaşdığın sənədlərə və seçdiyin saxlama xidmətinin məxfiliyinə diqqət et.
+- **Ehtiyat nüsxəni saxla** seçdiyin qovluğa şifrəli `.ritm` faylı yazır. Əvvəlki nüsxəni açmaq üçün onu yaratdığın vaxt istifadə etdiyin profil adı və şifrə lazımdır. E-poçtla şifrəni dəyişmək köhnə faylların şifrəsini dəyişmir.
+- **Fərdi PDF** şifrəsiz sənəd yaradır. Paylaşdığın fayllara diqqət et.
+- **Çıxış et** hesabı silmir. Ortaq telefonda məşqi bitirəndən və sinxronizasiyanı yoxlayandan sonra hesabdan çıx.
+- **Profil → Onlayn hesabı sil** cari şifrəni təsdiqlədikdən sonra Firebase hesabını və buluddakı məşq qeydini silir. Ayrı saxlanmış yerli profillər və ixrac faylları qalır. Digər cihazlarda açıq qalan sessiyalardan çıx.
+- **Profil → Profili sil** seçilmiş yerli profili silir. Tətbiqi telefondan silmək onlayn hesabı silmir. İxrac edilmiş faylları ayrıca silmək lazımdır.
 
-**Profil → Profili sil** düyməsi və şifrə ilə seçilmiş profili cihazdan silə bilərsən. Digər profillər qalır. Tətbiqin silinməsi və ya Android ayarlarında onun məlumatlarının təmizlənməsi bütün yerli profilləri silir. İxrac edilmiş fayllar ayrıca saxlanır və lazım gəldikdə onları özün silməlisən.
+## Başqa xidmətlər
+
+Android tətbiqi yeni versiyanı yoxlamaq üçün GitHub-a sorğu göndərir. GitHub IP ünvanını və tətbiq versiyasını görə bilər. Tətbiq bu sorğuya e-poçt, şifrə, ölçü və məşq məlumatları əlavə etmir. [GitHub məxfilik qaydaları](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+3D modellər birbaşa telefonda işləyir. Reklam, ayrıca analitika modulu, kamera, mikrofon, kontakt və məkan icazəsi tələb olunmur.
 
 [Məşq bələdçisinə qayıt](README.md)

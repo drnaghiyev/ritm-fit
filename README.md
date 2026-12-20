@@ -4,7 +4,7 @@
 
 <h1 align="center">Ritm Fit</h1>
 
-<p align="center">Azərbaycan dilində 3D məşq bələdçisi · Android</p>
+<p align="center">Pulsuz 3D məşq bələdçisi · Onlayn hesab · Android</p>
 
 <p align="center">
   <a href="https://github.com/drnaghiyev/ritm-fit/releases/latest/download/RitmFit.apk"><strong>Android üçün APK-nı yüklə</strong></a>
@@ -23,11 +23,31 @@
 ## Məşqə başla
 
 1. Android telefonunda [RitmFit.apk](https://github.com/drnaghiyev/ritm-fit/releases/latest/download/RitmFit.apk) faylını endir və aç. GitHub hesabı tələb olunmur.
-2. **Qeydiyyatdan keç** düyməsini seç. Profil adını və şifrəni təyin et. Cinsini, yaşını, çəkini və boyunu daxil et.
+2. **Qeydiyyatdan keç → Onlayn** seç. E-poçtunu təsdiqlə və profil adını, cinsini, yaşını, çəkini və boyunu daxil et. Hesab yaratmaq və məşq etmək pulsuzdur.
 3. Məşq günlərini, 30, 40 və ya 50 dəqiqəlik məşqi, avadanlığı və səviyyəni seç. **Planımı yarat** düyməsinə toxun.
 4. Hərəkətə baxmaq üçün **3D zal** bölməsini aç. Məşqi izləmək və setləri qeyd etmək üçün **Plan** bölməsində **Başla** düyməsini seç.
 
 Android 8.0 və ya daha yeni sistem, yenilənmiş Android System WebView və canlı 3D üçün WebGL 2.0 tələb olunur. Telefon quraşdırma üçün icazə istəsə, faylın bu səhifədən endirildiyini yoxla. Quraşdırıldıqdan sonra həmin icazəni bağlaya bilərsən.
+
+## Hesabını başqa telefonda aç
+
+**İlk qeydiyyat** üçün **Qeydiyyatdan keç → Onlayn** seç. E-poçtunu yaz, ən azı 10 simvoldan ibarət şifrə təyin et və **Hesab yarat** düyməsinə toxun. E-poçtundakı təsdiq keçidini aç, sonra Ritm Fit-ə qayıdıb **Təsdiqi yoxla** düyməsini seç. Profil və məşq planını tamamla.
+
+**Əvvəlki 3.0 profilin varsa**, tətbiqi silmədən yenilə. **Əvvəlki profilimi aç** düyməsindən köhnə profil adın və şifrənlə daxil ol. **Profil → Onlayn hesaba keç** seç, e-poçt ünvanını təsdiqlə. Profil, plan, çəki tarixçəsi, sevimlilər və məşq qeydləri boş onlayn hesaba köçürüləcək. Əvvəlki yerli profil telefonda ayrıca qalır. Onlayn hesabda artıq profil varsa, tətbiq onu əvəz etmir.
+
+**Başqa telefonda** eyni APK-nı quraşdır. **Daxil ol → Onlayn** seç və əvvəlki e-poçtla şifrəni yaz. Plan və nəticələr avtomatik yüklənəcək. Telefon dəyişməzdən əvvəl köhnə telefonda **Profil → İndi sinxronlaşdır** düyməsinə toxun və **Buludda saxlanılıb** yazısını yoxla.
+
+**Şifrəni unutmusan?** **Daxil ol → Onlayn → Şifrəmi unutdum** bölməsinə keç. E-poçt ünvanını yaz və **Bərpa keçidi göndər** seç. Məktubdakı keçiddə yeni şifrəni təyin et. Məktub görünmürsə, spam qovluğunu da yoxla. Təsdiq və bərpa məktubları `noreply@ritm-fit.firebaseapp.com` ünvanından gəlir. Bərpa keçidini heç kimə göndərmə.
+
+İnternet kəsiləndə aktiv profildəki dəyişikliklər şifrəli şəkildə telefonda gözləyir. Proqramı sildikdə hələ göndərilməmiş məlumatlar itə bilər. Bağlantı bərpa olunanda tətbiqi aç və sinxronizasiyanı yoxla. İki telefonda fərqli seçimlər edildikdə tarixçələr birləşdirilir. Eyni parametr üzrə fərq varsa, hansı dəyərin saxlanacağını **Profil** bölməsində seçə bilərsən.
+
+**Yalnız bu telefonda** işləmək üçün **Bu cihazda** seçimini istifadə et. Bu halda profil e-poçta bağlanmır. Yerli şifrəni e-poçtla bərpa etmək olmur. **Profil → Ehtiyat nüsxəni saxla** ilə şifrəli `.ritm` faylı götürə bilərsən. Fayl yaradıldığı vaxtkı profil adı və şifrə ilə açılır. [Məxfilik və hesabın silinməsi](PRIVACY.md)
+
+<p align="center">
+  <img src="media/online.png" width="30%" alt="E-poçt ilə hesaba giriş">
+  <img src="media/link.png" width="30%" alt="Cihazdakı köhnə profilin onlayn hesaba köçürülməsi">
+  <img src="media/forgot.png" width="30%" alt="Şifrənin e-poçtla bərpası">
+</p>
 
 ## 3D zalda 29 hərəkət
 
@@ -53,11 +73,9 @@ Həftədə üç gün olmaqla dörd həftəlik məşq planı qurulur. Ev, trenajo
 
 Yeddi günlük menyunun vegetarian seçimi var. 19 yaşdan etibarən gündəlik enerjinin təxmini hesablanmasını istəyə görə aça bilərsən. **Profil → Fərdi PDF** düyməsi planı, şəkilləri və menyunu 15 səhifəlik sənəddə saxlayır.
 
-**Profil yalnız cihazda saxlanır.** Bir telefonda bir neçə nəfər ayrı ad və şifrə ilə qeydiyyatdan keçə bilər. Bulud sinxronizasiyası və şifrə bərpası yoxdur. Telefonu dəyişməzdən və ya tətbiqi silməzdən əvvəl **Profil → Ehtiyat nüsxəni saxla** düyməsi ilə şifrəli `.ritm` faylı götür. Yeni telefonda **Ehtiyat nüsxədən bərpa et** düyməsini seç, faylı aç və əvvəlki ad və şifrəni daxil et. [Məxfilik məlumatlarını oxu](PRIVACY.md).
-
 ## Yenilənmə
 
-Tətbiq internet bağlantısı olduqda yeni buraxılışı yoxlayır. **Profil → Yenilənməni yoxla** düyməsi ilə bunu özün də edə bilərsən. Yeni paket varsa, onu endir, sonra Android-in quraşdırma sorğusunu təsdiqlə. Tətbiq paketin ölçüsünü, SHA-256 dəyərini, adını, versiyasını və imzasını yoxlayır. Məşqlər, 3D modellər və planlar internet olmadan da işləyir.
+Tətbiq internet bağlantısı olduqda yeni buraxılışı yoxlayır. **Profil → Yenilənməni yoxla** düyməsi ilə bunu özün də edə bilərsən. Yeni paket varsa, onu endir, sonra Android-in quraşdırma sorğusunu təsdiqlə. Tətbiq paketin ölçüsünü, SHA-256 dəyərini, adını, versiyasını və imzasını yoxlayır. Məşqlər, 3D modellər və planlar telefonun özündə işləyir. Onlayn hesaba giriş, sinxronizasiya, e-poçtla şifrə bərpası və yenilənmə internet tələb edir.
 
 Ritm Fit 3 yeni `az.ritmfit.app` paketi ilə quraşdırılır. Köhnə 1.0 və 2.0 buraxılışları ilə yanaşı işləyə bilər. Köhnə tətbiqdəki məlumatlar avtomatik köçürülmür. Yeni versiyanın gələcək yenilənmələri eyni paket üzərindən aparılır.
 
