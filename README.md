@@ -11,7 +11,7 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/drnaghiyev/ritm-fit/releases/latest">Buraxılış qeydləri</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/drnaghiyev/ritm-fit/releases/download/v3.0.0/RitmFit-3D.mp4">360° video</a>
+  <a href="https://github.com/drnaghiyev/ritm-fit/releases/latest/download/RitmFit-3D.mp4">360° video</a>
 </p>
 
 <p align="center">
@@ -32,11 +32,12 @@ Android 8.0 və ya daha yeni sistem, yenilənmiş Android System WebView və can
 ## 3D zalda 29 hərəkət
 
 <p align="center">
-  <a href="https://github.com/drnaghiyev/ritm-fit/releases/download/v3.0.0/RitmFit-3D.mp4"><img width="360" alt="Ritm Fit 3D modelləri ilə iki hərəkətin 360 dərəcə nümayişi" src="media/rotation.gif"></a>
+  <a href="https://github.com/drnaghiyev/ritm-fit/releases/latest/download/RitmFit-3D.mp4"><img width="360" alt="Ritm Fit 3D modelləri ilə iki hərəkətin 360 dərəcə nümayişi" src="media/rotation.gif"></a>
 </p>
 
 - Hər hərəkət üçün qadın və kişi modeli var. Ekrandakı model düyməsi ilə onları dəyiş.
 - Bir barmaqla sürüşdürərək modeli 360° fırlat. İki barmaqla böyüdüb kiçilt. Ön, yan və arxa görünüşlərə bir toxunuşla keç.
+- Modelin altındakı **bucaq göstəricisinə** toxunanda avtomatik 360° baxış başlayır. Modelə toxunduqda idarəetmə yenidən sənə keçir.
 - Parlaq qırmızı əsas, tünd qırmızı köməkçi əzələ qruplarını göstərir. Əzələ işarələrini və trenajoru ayrıca gizlədə bilərsən.
 - Animasiyanı dayandır, sürətini dəyiş və ya sürgünü istədiyin mərhələyə çək.
 
